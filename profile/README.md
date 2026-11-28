@@ -21,6 +21,19 @@
   <a href="https://github.com/cybercoretech?tab=repositories"><strong>VIEW THE REPOSITORIES ↗</strong></a>
 </p>
 
+## START HERE
+
+| | Project | What it is |
+|---|---|---|
+| 🧩 | [**cybercore-agent-skills**](https://github.com/cybercoretech/cybercore-agent-skills) · [explorer ↗](https://cybercoretech.github.io/cybercore-agent-skills/) | 81 skills and 5 rule files that install the same way into 13 AI coding agents |
+| 🖥️ | [**cyberterm**](https://github.com/cybercoretech/cyberterm) · [site ↗](https://cybercoretech.github.io/cyberterm/) | A GPU terminal for developers: splits and sessions, command blocks, searchable history, coding agents in their own tabs |
+| 🕹️ | [**runeway**](https://github.com/cybercoretech/runeway) · [site ↗](https://runeway-arcade.pages.dev/) | A retro side-scrolling view of your running coding agents, in the terminal |
+| 👻 | [**zsh-ghost-ai**](https://github.com/cybercoretech/zsh-ghost-ai) · [site ↗](https://cybercoretech.github.io/zsh-ghost-ai/) | Inline AI ghost-text completions for zsh as you type |
+| 🚀 | [**NovaStack**](https://github.com/cybercoretech/NovaStack) · [site ↗](https://novastack-rs.pages.dev/) | Generates production-ready Rust backend scaffolding, on crates.io |
+| 🧱 | [**tessera**](https://github.com/cybercoretech/tessera) · [site ↗](https://tessera-8gd.pages.dev/) | A lightweight, token-driven static site generator and scaffolding CLI in Rust |
+
+<p align="center"><a href="https://cybercoretech.net/dev-team/"><strong>JOIN THE CYBERCORE DEV TEAM ↗</strong></a></p>
+
 <details>
 <summary><strong>THEME CHOOSER / 72 THEMES + CYBERCORE TECH MASTER MIX</strong></summary>
 
